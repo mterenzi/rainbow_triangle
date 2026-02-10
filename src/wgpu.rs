@@ -6,6 +6,7 @@ use winit::{dpi::PhysicalSize, window::Window};
 use crate::primitives::{TRIANGLE_VERTICES, Uniforms, Vertex};
 
 pub struct WgpuState<'a> {
+    #[allow(dead_code)]
     instance: wgpu::Instance,
     surface: wgpu::Surface<'a>,
     device: wgpu::Device,
