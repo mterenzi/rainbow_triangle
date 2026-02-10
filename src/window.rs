@@ -11,8 +11,8 @@ use crate::{UserConfig, wgpu::WgpuState};
 
 #[derive(Default)]
 pub struct App<'a> {
-    window: Option<Arc<Window>>,
     state: Option<WgpuState<'a>>,
+    window: Option<Arc<Window>>,
     last_frame: Option<Instant>,
     user_config: UserConfig,
 
